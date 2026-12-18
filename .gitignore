@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Training artifacts — regenerate with src/train_lora.py (data/create_dataset.py first)
+models/
+mlruns/
+mlflow.db
+data/ml_qa_dataset/
+.hf_cache/
+
+# OS
+.DS_Store
+**/.DS_Store
+
+data/text_classifier_data.pt
